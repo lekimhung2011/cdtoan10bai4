@@ -1,0 +1,6 @@
+{
+  "name": "Bài 4: Nhị thức Newton",
+  "description": "Ứng dụng học tập song ngữ Việt – Anh Toán 10 (Chuyên đề học tập – KNTT, trang 32–37): Lý thuyết tương tác, Phòng thí nghiệm nhị thức, SGK tương tác, Luyện tập và Gia sư AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

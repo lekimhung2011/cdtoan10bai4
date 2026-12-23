@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  html {
+    font-family: "Noto Sans", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    line-height: 1.65;
+  }
+}
+
+.katex {
+  font-size: 1.05em;
+}
+
+.katex-display {
+  margin: 0.5em 0;
+}
+
+.math-inline {
+  display: inline;
+  white-space: normal;
+}
+
+.math-block-scroll {
+  overflow-x: auto;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.ipa {
+  font-family: "Noto Sans", "Charis SIL", "Gentium Plus", "Doulos SIL", "DejaVu Sans", "Segoe UI", "Arial Unicode MS", sans-serif;
+  font-style: normal;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0;
+  letter-spacing: 0.01em;
+  font-size: 1.05em;
+}
+
+.rich-prose p {
+  line-height: 1.75;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #formula-print-area,
+  #formula-print-area * {
+    visibility: visible;
+  }
+
+  #formula-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    max-width: none !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    padding: 16px !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  #formula-print-area .no-print {
+    display: none !important;
+  }
+}
